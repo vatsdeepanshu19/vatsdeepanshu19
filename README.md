@@ -1,3 +1,4 @@
+![Deepanshu Vats - Data Analyst](github-banner.png)
 
 # Hi, I'm Deepanshu Vats 👋
 
